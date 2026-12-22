@@ -25,6 +25,6 @@ More: [emporium](https://github.com/vpetreski/emporium) (Java 25, Spring Boot 4,
 
 - **Make it provable.** A claim in a README links to the test, the measurement or the proof behind it.
 - **Write the decision down.** Architecture records say what was rejected and what would change my mind.
-- **Agents build, evidence decides.** I use AI for most of the typing and none of the judgment about when it is done.
+- **Agents build, evidence decides.** Work is done when a test, a verifier or a proof says so, never because a model does.
 
 [vanja.io](https://vanja.io) · [LinkedIn](https://www.linkedin.com/in/vpetreski)
